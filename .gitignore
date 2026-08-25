@@ -217,5 +217,5 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Local personal notes (not part of the project)
-personal-readme/
+# Local study / research notes (not part of the shipped project)
+study-notes/
