@@ -1,0 +1,5 @@
+# Phase 0 — Multi-Agent AI Test Orchestrator (foundation)
+#
+# Pin to stable mcp 1.x. The SDK's 2.x line is still pre-release and can
+# change APIs between alphas; `<2` keeps `pip install -r` reproducible.
+mcp>=1.27,<2
